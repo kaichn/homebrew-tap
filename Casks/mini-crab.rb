@@ -7,7 +7,7 @@ cask "mini-crab" do
   desc "Claude Code limits in the menu bar, with Clawd"
   homepage "https://github.com/kaichn/mini-crab"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Mini Crab.app"
 

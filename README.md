@@ -1,6 +1,7 @@
 # Homebrew tap
 
 ```sh
+brew trust --cask kaichn/tap/mini-crab   # Homebrew asks this for taps outside its own
 brew install --cask kaichn/tap/mini-crab
 ```
 
