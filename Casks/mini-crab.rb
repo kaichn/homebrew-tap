@@ -1,6 +1,6 @@
 cask "mini-crab" do
-  version "1.1.0"
-  sha256 "b72bd3b0e3a3edd848801bffb075d0ccba17264600ec60f5748a71fdedb0eea7"
+  version "1.2.0"
+  sha256 "1d0ff67841d4a23502705538ce3cc6fd119030fdfbc8b5c0d0dc96632e197222"
 
   url "https://github.com/kaichn/mini-crab/releases/download/v#{version}/MiniCrab-#{version}-macos.zip"
   name "Mini Crab"
